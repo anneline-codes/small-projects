@@ -1,0 +1,26 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #87ceeb;
+  padding-top: 50px;
+}
+
+input {
+  padding: 8px;
+  width: 200px;
+}
+
+button {
+  padding: 8px 15px;
+  margin-left: 5px;
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 18px;
+}
+.sunny { background-color: #87ceeb; } 
+.cloudy { background-color: #b0c4de; } 
+.rainy { background-color: #778899; }  
+.cold { background-color: #00bfff; }   
+.hot { background-color: #ff8c00; }
