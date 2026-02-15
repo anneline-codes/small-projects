@@ -1,0 +1,36 @@
+Mizero Anne Line
+Email: lineanne65@gmail.com
+Phone: +250 794503827
+
+Professional Summary
+Dynamic and creative web developer in training, blending persuasive communication with technical coding expertise. Experienced in designing citizen‑friendly projects like EcoSense and EMS, with growing skills in Node.js, MongoDB, and PHP. Persistent problem‑solver and collaborative leader, eager to contribute to impactful digital solutions.
+
+Skills
+Web Development: HTML, CSS, JavaScript, PHP
+
+Backend: Node.js, Express, MongoDB
+
+Design: Campaign flyers, branded layouts, persuasive messaging
+
+Other: Troubleshooting, rapid iteration, collaborative teamwork
+
+Projects
+EcoSense: Designed a multi‑page website with polished CSS and interactive features to promote environmental awareness.
+
+EMS (Employee Management System): Built backend routes with Express, connected MongoDB databases, and debugged environment setups for reliable functionality.
+
+Campaign Materials: Created persuasive flyers and slogans, blending design and storytelling to connect with audiences.
+
+Education
+Rwanda Coding Academy
+Relevant coursework: Web Development, Programming Fundamentals, Database Systems
+
+Achievements
+Led a successful school election campaign with innovative outreach materials.
+
+Rapidly iterated technical solutions to resolve backend errors and database connectivity issues.
+
+Recognized for blending creativity with technical execution in collaborative projects.
+
+Interests
+Persuasive writing, visual storytelling, citizen‑friendly tech projects, leadership initiatives.

@@ -73,13 +73,27 @@
             box-shadow: 0 4px 8px rgba(0,0,0,0.2);
         }
 
-        .hero {
+        /* .hero {
             background: linear-gradient(135deg, #bdc5e4 0%, #04baf7 100%);
             color: white;
             text-align: center;
             padding: 60px 20px;
             margin: 20px 5%;
             border-radius: 20px;
+        } */
+
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+                        url('https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=1600') center/cover;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 2rem;
+            margin-top: 60px;
         }
 
         .hero h1 {

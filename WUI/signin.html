@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        form{
+            margin: 0 auto;
+            width: 300px;
+                background-color: #f2f2f2;
+                padding: 20px;
+                border-radius: 5px; 
+        }
+    </style>
+</head>
+<body>
+    <h2>The &lt;div&gt; tag is a generic container </h2>
+    5 &ne; 3
+    <form method="GET" enctype="multipart/form-data">
+        <fieldset>
+            <legend>Personal Info</legend>
+            <label for="fname">First Name:</label>
+            <input type="text" name="fname" id="fname" >
+             <br>
+             <label for="lname">Last Name:</label>
+             <input type="text" name="lname" id="lname">
+             <br>
+             Password:<input type="password" name="pass" pattern=".{8,50}">
+             <br>
+        </fieldset>
+        <fieldset><legend>Nationality and Hobby</legend>
+             Picture:<input type="color" name="pic">
+             <br>
+             Nationality:<select name="nationality" multiple="multiple">
+                <option value="egypt">Egypt</option>
+                <option value="usa">USA</option>
+                <option value="france">France</option>
+                <option value="italy">Italy</option>
+                <option value="germany">Germany</option>   
+             </select>
+             <input type="submit" value="signup">
+             <input type="reset" value="clear">
+        </fieldset>
+    </form>
+    <figure>
+        <img src="/wui-work/KUNDWA.png" alt="Kundwa">
+        <caption>kundwa yararashwe </caption>
+    </figure>
+</body>
+</html>

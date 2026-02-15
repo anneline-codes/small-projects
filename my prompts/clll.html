@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Brains 📚</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        header {
+            background: rgba(26, 35, 126, 0.95);
+            color: white;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-links a, nav > a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover, nav > a:hover {
+            color: #ffd54f;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+                        url('https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=1600') center/cover;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 2rem;
+            margin-top: 60px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+        }
+
+        .promotion {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 1.5rem 3rem;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-top: 2rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        section {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            color: #1a237e;
+            text-align: center;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            margin: 1.5rem 0 1rem;
+            color: #3f51b5;
+        }
+
+        #about {
+            background: #f5f5f5;
+        }
+
+        .book-gallery, .team {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .book-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .book-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+        }
+
+        .book-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .book-info {
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .book-info h3 {
+            margin: 0;
+            color: #1a237e;
+        }
+
+        .book-info p {
+            color: #666;
+        }
+
+        #contact {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        #contact h2 {
+            color: white;
+        }
+
+        form {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: #333;
+            font-weight: 600;
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 0.8rem;
+            border: 2px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 1rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .submit-btn:hover {
+            transform: scale(1.02);
+        }
+
+        footer {
+            background: #1a237e;
+            color: white;
+            padding: 3rem 2rem 1rem;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3, .footer-section h4 {
+            margin-bottom: 1rem;
+            color: #ffd54f;
+        }
+
+        .social-links {
+            margin: 0.5rem 0;
+        }
+
+        .social-links a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .social-links a:hover {
+            color: #ffd54f;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .nav-links {
+                gap: 1rem;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Smart Brains 📚</div>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#books">Books</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="hero" id="home">
+            <h1>🙌 WELCOME dear customer!!</h1>
+            <p>Smart Brains is the solution for people who like reading</p>
+            <p>We allow you to evaluate books in different libraries</p>
+            <div class="promotion">
+                🎉 SEASONAL PROMOTION - Special Offers Available! 😁
+            </div>
+        </div>
+
+        <section id="about">
+            <h2>About Smart Brains</h2>
+            <p>Smart Brains works hand in hand with different libraries across the country to bring you the best reading experience possible.</p>
+            
+            <h3>👉 Our Mission</h3>
+            <p>We are looking forward to enabling all people with a reading hobby to access books online and also be able to order and buy them conveniently.</p>
+            
+            <h3>👉 Our Vision</h3>
+            <p>Smart Brains wants to expand and build a strong connection between all libraries across the world, creating a global community of readers.</p>
+        </section>
+
+        <section id="books">
+            <h2>Books in Our Collection</h2>
+            <p style="text-align: center; margin-bottom: 2rem;">You can book or order the book you liked here</p>
+            
+            <div class="book-gallery">
+                <div class="book-card">
+                    <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=400" alt="Book 1">
+                    <div class="book-info">
+                        <h3>Classic Literature</h3>
+                        <p>Explore timeless stories</p>
+                    </div>
+                </div>
+                <div class="book-card">
+                    <img src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=400" alt="Book 2">
+                    <div class="book-info">
+                        <h3>Modern Fiction</h3>
+                        <p>Contemporary bestsellers</p>
+                    </div>
+                </div>
+                <div class="book-card">
+                    <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=400" alt="Book 3">
+                    <div class="book-info">
+                        <h3>Non-Fiction</h3>
+                        <p>Learn and discover</p>
+                    </div>
+                </div>
+                <div class="book-card">
+                    <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?w=400" alt="Book 4">
+                    <div class="book-info">
+                        <h3>Self-Development</h3>
+                        <p>Grow and improve</p>
+                    </div>
+                </div>
+            </div>
+            
+            <h2 style="margin-top: 4rem;">Meet our team</h2>
+            <div class="team">
+                <div class="book-card">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400" alt="CEO">
+                    <div class="book-info"><h3>CEO</h3></div>
+                </div>
+                <div class="book-card">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400" alt="CO-founder">
+                    <div class="book-info"><h3>CO-founder</h3></div>
+                </div>
+                <div class="book-card">
+                    <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=400" alt="Advisor">
+                    <div class="book-info"><h3>Advisor</h3></div>
+                </div>
+                <div class="book-card">
+                    <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400" alt="DG">
+                    <div class="book-info"><h3>DG</h3></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Get Granted Access</h2>
+            <p style="text-align: center; margin-bottom: 30px;">Fill this form to access our complete collection</p>
+            
+            <form>
+                <div class="form-group">
+                    <label for="name">Your Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="book">Book's Name:</label>
+                    <input type="text" id="book" name="book" placeholder="Which book are you interested in?" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Your Email:</label>
+                    <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                </div>
+                
+                <button type="submit" class="submit-btn">Submit Request</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>📧 smartbrains@gmail.com</p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#">Facebook: Smart_Brains official</a>
+                </div>
+                <div class="social-links">
+                    <a href="#">Instagram: Smart_Brains official</a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Smart Brains</h4>
+                <p>Connecting readers worldwide 📚</p>
+            </div>
+        </div>
+        <p style="margin-top: 30px; opacity: 0.8;">© 2025 Smart Brains. All rights reserved.</p>
+    </footer>
+</body>
+</html>

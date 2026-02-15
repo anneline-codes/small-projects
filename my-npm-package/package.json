@@ -1,0 +1,21 @@
+{
+  "name": "my-npm-package",
+  "version": "1.0.0",
+  "description": "my npm package",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "anne"
+  },
+  "keywords": [
+    "my-npm-password"
+  ],
+  "author": "anne-line",
+  "license": "ISC",
+  "dependencies": {
+    "my-npm-package": "^0.0.1"
+  }
+}
